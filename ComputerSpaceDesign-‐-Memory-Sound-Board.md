@@ -17,14 +17,14 @@ Vertical mirroring is achieved by setting the first input for all UA5 gates to h
 Rotation is achieved by UD6, UC6, UB6 and UA6 by setting select line A to high. This is triggered by UC5.A pin 3 on high. The origin of UC5:A pin 3 is an evaluation of vector counter bits 3 and 4.
 
 The modifier table for all 8 segments is as follows (starting with A at 5 past 12:00, going to H at 5 before 12:00):
-segment A -> shapes 1-4, no modifiers
-segment B -> shapes 4-1, rotation, v-mirror and h-mirror
-segment C -> shapes 1-4, rotation and v-mirror
-segment D -> shapes 4-1, v-mirror
-segment E -> shapes 1-4, v-mirror and h-mirror
-segment F -> shapes 4-1, rotation
-segment G -> shapes 1-4, rotation and h-mirror
-segment H -> shapes 4-1, h-mirror
+* segment A -> shapes 1-4, no modifiers
+* segment B -> shapes 4-1, rotation, v-mirror and h-mirror
+* segment C -> shapes 1-4, rotation and v-mirror
+* segment D -> shapes 4-1, v-mirror
+* segment E -> shapes 1-4, v-mirror and h-mirror
+* segment F -> shapes 4-1, rotation
+* segment G -> shapes 1-4, rotation and h-mirror
+* segment H -> shapes 4-1, h-mirror
 
 ![CS-MemoryBrd_RocketVectors](https://github.com/user-attachments/assets/3795c139-4a8d-40bc-bc01-bac484ea1864)
 
