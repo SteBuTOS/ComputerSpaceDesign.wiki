@@ -10,3 +10,6 @@ The book "The Textbook of Video Game Logic, Vol. 1" covers some of this topics.
 
 A PDF copy can be downloaded at:
 [https://discrete.mameworld.info/Docs/VGLvol1.pdf](https://discrete.mameworld.info/Docs/VGLvol1.pdf)
+
+Another great read is the following source:
+[https://www.masswerk.at/rc2017/04/02.html](https://www.masswerk.at/rc2017/04/02.html)
