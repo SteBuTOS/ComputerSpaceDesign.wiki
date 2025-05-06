@@ -1,6 +1,6 @@
 Welcome to the ComputerSpaceDesign wiki!
 
-There is some basics, that help a lot to getting along with the understanding of the design:
+There are some basics, that help a lot to getting along with the understanding of the design:
 * Composite Video Signals
 * Binary numerics
 * Logic gates/ boolean operations
