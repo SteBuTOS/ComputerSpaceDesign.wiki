@@ -2,9 +2,9 @@
 ![cs-pcb-docu-sync](https://github.com/user-attachments/assets/11513f8a-a324-4640-bc0a-ea30eb600ddc)
 
 # Credit Management
-* The presence of a credit is indicated as long as the relais switch is closed. It will become closed initially, as soon as the coin switch gets triggered, and held closed as long as Q13 receives a high signal on it's base. As soon as the base signal goes to low, the power supply for the relais coil collapses, allowing the relais-switch to open up again.
+* The presence of a credit is indicated as long as the relay switch is closed. It will become closed initially, as soon as the coin switch gets triggered, and held closed as long as Q13 receives a high signal on it's base. As soon as the base signal goes to low, the power supply for the relay coil collapses, allowing the relay-switch to open up again.
 
-* As long as the relais switch is closed, the signal line that is directed to UE3:B (NOT-gate) gets pulled to ground, so that the signal coming out of the NOT-gate is high. And of course the other way around.
+* As long as the relay switch is closed, the signal line that is directed to UE3:B (NOT-gate) gets pulled to ground, so that the signal coming out of the NOT-gate is high. And of course the other way around.
 
 * That means, that the signal that comes out of UE3:B pin 4 is high, if a credit is present, and low, if no credit is present. That signal on low (no credit) is getting into UG3:B and UG3:A to their (active low) reset pin, holding both states to low, while no credit is present.
 
@@ -24,7 +24,7 @@
 
 The endurance of the Q signal of UH3 depends on the configuration of the 74121. In this particular case, it is C9 with a default capacitance of 200nF. This configuration results in a Q-signal of approx. 250µs. The relay must have a release-time within this timespan to work properly.
 
-Options for relays.
+Options for relays:
 * SPST Relay, Compac 2187 P/N 150-5, 5V DC Coil (or replacement with similar properties)
 * Alternative Relay, SPST, 5V DC Coil, release-time >250µs **with increased capacitance on C9** (e.g. 3.5µF for release-time of 3ms)
 * Optocoupler replacement
