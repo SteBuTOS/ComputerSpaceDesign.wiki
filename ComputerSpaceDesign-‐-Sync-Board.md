@@ -22,4 +22,10 @@
 
 * Both Q's (UH3 and UD2:A) are going in the NAND-gate UG2:D, so that if both credits are consumed, the output of UG2:D on pin 11 is pulled low, which will end up on the base of Q13 and interrupt the current flow for the relais coil, allowing its switch to open up again and set the credit-indicator line on low again).
 
-However, the endurance of the Q signal of UH3 depends on the configuration of the 74121. In this particular case, it is C9 with a 200nF capacitance. This configuration results in a Q-signal of approx. 240µs, while the relais replacement I used has a release time of up to 3ms. 
+The endurance of the Q signal of UH3 depends on the configuration of the 74121. In this particular case, it is C9 with a default capacitance of 200nF. This configuration results in a Q-signal of approx. 250µs. The relay must have a release-time within this timespan to work properly.
+
+Options for relays.
+* SPST Relay, Compac 2187 P/N 150-5, 5V DC Coil (or replacement with similar properties)
+* Alternative Relay, SPST, 5V DC Coil, release-time >250µs **with increased capacitance on C9** (e.g. 3.5µF for release-time of 3ms)
+* Optocoupler replacement
+* Bypassing Credit Management by pulling UE3:B pin 3 to ground (bodge wire on UE3:B from pin 3 to pin 7, results on an all time present credit)
