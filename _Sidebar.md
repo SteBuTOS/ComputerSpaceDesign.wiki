@@ -1,1 +1,2 @@
 [ComputerSpaceDesign - Home](https://github.com/SteBuTOS/ComputerSpaceDesign/wiki/ComputerSpaceDesign-%E2%80%90-Home)
+[ComputerSpaceDesign - Sync Board](https://github.com/SteBuTOS/ComputerSpaceDesign/wiki/ComputerSpaceDesign-%E2%80%90-Sync-Board)
