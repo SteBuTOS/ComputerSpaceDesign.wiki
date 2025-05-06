@@ -1,1 +1,25 @@
+# Overview
 ![cs-pcb-docu-sync](https://github.com/user-attachments/assets/11513f8a-a324-4640-bc0a-ea30eb600ddc)
+
+# Credit Management
+* The presence of a credit is indicated as long as the relais switch is closed. It will become closed initially, as soon as the coin switch gets triggered, and held closed as long as Q13 receives a high signal on it's base. As soon as the base signal goes to low, the power supply for the relais coil collapses, allowing the relais-switch to open up again.
+
+* As long as the relais switch is closed, the signal line that is directed to UE3:B (NOT-gate) gets pulled to ground, so that the signal coming out of the NOT-gate is high. And of course the other way around.
+
+* That means, that the signal that comes out of UE3:B pin 4 is high, if a credit is present, and low, if no credit is present. That signal on low (no credit) is getting into UG3:B and UG3:A to their (active low) reset pin, holding both states to low, while no credit is present.
+
+* UG3:B is used as a 1-bit memory cell, that momorizes if the machine draws a normal image (1s-level) or an inverted image (extended play/ "Hyperspace")
+
+* UG3:A is used as a 1-bit memory cell, that memorizes if the machine is either in game mode (Q on pin 5 on high) or in attract mode (Qbar on pin 6 on high). 
+
+* The signal that comes out of UG3:A pin 6 is used to trigger a credit consumption (whenever the machine state falls back from play mode to attract mode). This signal is going up to the trigger of UH3 (a 74121 monostable multivibrator). 
+
+* UH3 is used as a 1-bit memory cell to memorize/indicate if the first credit is already consumed (consumed if Q is going to high)
+
+* UD2:A (7474 flip-flop) is used as a 1-bit memory cell to memorize/indicate if the second credit is already consumed (consumed if its Q is going to high)
+
+* The consumption of UD2:A's credit is either permanently present, depending on, if the 2PlayPerCoinSW is closed or not. The second trigger is Qbar of UH3, which works similar like a counter chain.
+
+* Both Q's (UH3 and UD2:A) are going in the NAND-gate UG2:D, so that if both credits are consumed, the output of UG2:D on pin 11 is pulled low, which will end up on the base of Q13 and interrupt the current flow for the relais coil, allowing its switch to open up again and set the credit-indicator line on low again).
+
+However, the endurance of the Q signal of UH3 depends on the configuration of the 74121. In this particular case, it is C9 with a 200nF capacitance. This configuration results in a Q-signal of approx. 240µs, while the relais replacement I used has a release time of up to 3ms. 
