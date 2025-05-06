@@ -26,6 +26,6 @@ The endurance of the Q signal of UH3 depends on the configuration of the 74121. 
 
 Options for relays:
 * SPST Relay, Compac 2187 P/N 150-5, 5V DC Coil (or replacement with similar properties)
-* Alternative Relay, SPST, 5V DC Coil, release-time >250µs **with increased capacitance on C9** (e.g. 3.5µF for release-time of 3ms)
+* Alternative Relay, SPST, 5V DC Coil, **release-time >250µs with increased capacitance on C9** (e.g. 3.5µF for release-time of 3ms)
 * Optocoupler replacement
 * Bypassing Credit Management by pulling UE3:B pin 3 to ground (bodge wire on UE3:B from pin 3 to pin 7 (gnd), results on an all time present credit)
