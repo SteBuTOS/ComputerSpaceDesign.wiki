@@ -22,6 +22,8 @@
 
 * Both Q's (UH3 and UD2:A) are going in the NAND-gate UG2:D, so that if both credits are consumed, the output of UG2:D on pin 11 is pulled low, which will end up on the base of Q13 and interrupt the current flow for the relais coil, allowing its switch to open up again and set the credit-indicator line on low again).
 
+![cs_pcb_docu-sync-credit](https://github.com/user-attachments/assets/1dfbdd5c-f821-4795-a3d0-35d4537a269a)
+
 The endurance of the Q signal of UH3 depends on the configuration of the 74121. In this particular case, it is C9 with a default capacitance of 200nF. This configuration results in a Q-signal of approx. 250µs. The relay must have a release-time within this timespan to work properly.
 
 Options for relays:
