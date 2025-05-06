@@ -14,3 +14,5 @@ A PDF copy can be downloaded at:
 Another great read is the following source:
 [https://www.masswerk.at/rc2017/04/02.html](https://www.masswerk.at/rc2017/04/02.html)
 
+Note: This Wiki is work in progress. There will be more to come.
+
