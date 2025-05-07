@@ -31,3 +31,14 @@ Options for relays:
 * Alternative Relay, SPST, 5V DC Coil, **release-time >250µs with increased capacitance on C9** (e.g. 3.5µF for release-time of 3ms)
 * Optocoupler replacement
 * Bypassing Credit Management by pulling UE3:B pin 3 to ground (bodge wire on UE3:B from pin 3 to pin 7 (gnd), results on an all time present credit)
+
+# Start Condition
+
+The start conditios are handled by UG2:C and UF2:A
+
+The start is triggered by the StartSwitch and additional conditions are retrieved from UE3:B pin 4 (HI if credit is present) and UG3:A pin 6 (HI if in attract mode).
+
+This means, a new game is initiated when...
+* StartSwitch is pressed and released,
+* A credit is present and
+* Machine is in attract mode
