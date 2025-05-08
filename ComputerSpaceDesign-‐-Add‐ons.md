@@ -9,6 +9,8 @@ The pin-layout is as follows (birds-eye view in direction to the top-side of the
 
 # Relay Replacement
 
+The default configuration of the CS sync-board requires a relay with a release-time of approx. 250µs. In case, that a propper replacement has to be sourced and might be challenging to find, an optocoupler replacement can be used.
+
 The relay replacement uses an 4N25 optocoupler IC. It consists of an internal IR LED and an IR phototransistor.
 The internal IR LED requires an 360 Ohm resistor to adapt the 5VDC of the CS sync-board to an appropriate level.
 Therefore the orientation of the relay replacement board, relative to the sync-board is importand and must be as follows:
