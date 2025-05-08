@@ -77,4 +77,4 @@ The logic gates in the 7-Segment logic group are now determining if the raster p
 
 ![Screenshot 2025-05-08 151248](https://github.com/user-attachments/assets/ba39f3fc-79a2-4982-ac5c-7337e54caa35)
 
-As a result of the circuit design, the digits have a size of 8 (width) by 16 (height) "pixels", with a line width of 2 pixels and are asymetric in the vertical. For the same reasons, there is a space of 8 pixels between the tenth and the units of the timer display.
+As a result of the circuit design, the digits have a size of 8 (width) by 16 (height) "pixels", with a line width of 2 pixels and are asymmetric along the vertical axis. For the same reasons, there is a space of 8 pixels between the tenth and the units of the timer display.
