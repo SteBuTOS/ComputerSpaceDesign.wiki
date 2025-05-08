@@ -42,3 +42,15 @@ This means, a new game is initiated when...
 * StartSwitch is pressed and released,
 * A credit is present and
 * Machine is in attract mode
+
+# 12.6 VAC to 12 VDC Bridge rectifier
+
+The sync-board is just hosting the 12 V rectifier, but has no need for 12 V for its remaining circuitry.
+12 VDC are necessary for
+* Sound creation on the memory/sound board and
+* powering the coin counter
+
+In case a modern switching power supply or a standard PC PSU is used, the whole section is unnecessary and could remain unpupulated.
+In that case the external 12 VDC has to be provided to
+* Motion/sound board edge connector J3-21
+* The coin counter has to be connected to 12 VDC and the sync board edge connector J5-19 (CoinCounter2)
