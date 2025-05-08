@@ -64,7 +64,7 @@ Note: On the sync board, edge connector J5-16 (CoinCounter1) would normaly provi
 
 An array of logic gates uses the horizontal and vertical counters as input, to check, if the actual raster position is at a spot, where either a score or a timer digit has to be displayed. It also determines which counters value should be visualized and provides that information as select lines A and B to the multiplexers at UG1 and UF1.
 
-![Screenshot 2025-05-08 143842](https://github.com/user-attachments/assets/e95c6a60-97f8-4e3c-ad74-a4a4d1c40d7b)
+![Screenshot 2025-05-08 152844](https://github.com/user-attachments/assets/412a55f3-2913-4390-8c79-0e7714adbd9b)
 
 ## Counter Selection
 
