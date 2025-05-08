@@ -57,3 +57,20 @@ In that case the external 12 VDC has to be provided to
 * The coin counter has to be connected to 12 VDC and the sync board edge connector J5-19 (CoinCounter2)
 
 Note: On the sync board, edge connector J5-16 (CoinCounter1) would normaly provide 12VDC (comming from the rectifier) and would not be used in this specific case.
+
+# Score/Timer Digits
+
+## 16x16 Area Check
+
+An array of logic gates uses the horizontal and vertical counters as input, to check, if the actual raster position is at a spot, where either a score or a timer digit has to be displayed. It also determines which counters value should be visualized and provides that information as select lines A and B to the multiplexers at UG1 and UF1.
+
+![Screenshot 2025-05-08 143842](https://github.com/user-attachments/assets/e95c6a60-97f8-4e3c-ad74-a4a4d1c40d7b)
+
+## Counter Selection
+
+The two multiplexers at UG1 and UF1 are receiving the 4 bit values of all 4 counters for saucer score, rocket score and timer (units and tenth). It selects the 4 bits of just one counter, depending on the select lines that where provided by the 16x16 area check and forwards the 4 bits of the selected counter to the 7-segment logic section.
+
+## 7-Segment Logic
+
+The 16x16 area check already determined, that the actual raster position is in the area of a score/timer digit and which counter has to be displayed.
+The logic gates in the 7-Segment logic group are now determining if the raster position is within that 16x16 area at a pixel location, where a segment of the digit has to be displayed. At it's core, it is the 7448 at UD5 who translates the 4 bit counter value into signals for each segment of the 7-segment display. As a 7-segment display is only capable to properly process values from 0 to 9, values beyond 9 will result in unrecognizable output.
