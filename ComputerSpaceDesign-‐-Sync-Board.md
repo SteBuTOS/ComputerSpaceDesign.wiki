@@ -76,3 +76,5 @@ The 16x16 area check already determined, that the actual raster position is in t
 The logic gates in the 7-Segment logic group are now determining if the raster position is within that 16x16 area at a pixel location, where a segment of the digit has to be displayed. At it's core, it is the 7448 at UD5 who translates the 4 bit counter value into signals for each segment of the 7-segment display. As a 7-segment display is only capable to properly process values from 0 to 9, values beyond 9 will result in unrecognizable output.
 
 ![Screenshot 2025-05-08 151248](https://github.com/user-attachments/assets/ba39f3fc-79a2-4982-ac5c-7337e54caa35)
+
+As a result of the circuit design, the digits have a size of 8 (width) by 16 (height) "pixels", with a line width of 2 pixels and are asymetric in the vertical. For the same reasons, there is a space of 8 pixels between the tenth and the units of the timer display.
