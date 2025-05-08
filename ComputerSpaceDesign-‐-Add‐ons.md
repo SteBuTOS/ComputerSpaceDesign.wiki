@@ -10,7 +10,7 @@ The pin-layout is as follows (birds-eye view in direction to the top-side of the
 # Relay Replacement
 
 The relay replacement uses an 4N25 optocoupler IC. It consists of an internal IR LED and an IR phototransistor.
-The internal IR LED requires an 360 Ohm resistor to adapt the 5VDC of the CS sync-board to an approbriate level.
+The internal IR LED requires an 360 Ohm resistor to adapt the 5VDC of the CS sync-board to an appropriate level.
 Therefore the orientation of the relay replacement board, relative to the sync-board is importand and must be as follows:
 
 ![Screenshot 2025-05-08 110834](https://github.com/user-attachments/assets/c0534767-2175-4a24-a800-1a37dc0f4948)
