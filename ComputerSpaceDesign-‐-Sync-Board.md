@@ -50,7 +50,7 @@ The sync-board is just hosting the 12 V rectifier, but has no need for 12 V for 
 * Sound creation on the memory/sound board and
 * powering the coin counter
 
-In case a modern switching power supply or a standard PC PSU is used that already provided 12VDC, the whole section is unnecessary and could remain unpopulated.
+In case a modern switching power supply or a standard PC PSU is used that already provides 12VDC, the whole section is unnecessary and could remain unpopulated.
 
 In that case the external 12 VDC has to be provided to
 * Motion/sound board edge connector J3-21
