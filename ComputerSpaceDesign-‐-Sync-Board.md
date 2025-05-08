@@ -55,3 +55,4 @@ In case a modern switching power supply or a standard PC PSU is used, the whole 
 In that case the external 12 VDC has to be provided to
 * Motion/sound board edge connector J3-21
 * The coin counter has to be connected to 12 VDC and the sync board edge connector J5-19 (CoinCounter2)
+Note: On the sync board, edge connector J5-16 (CoinCounter1) would normaly provide 12VDC (comming from the rectifier) and would not be used in this specific case.
