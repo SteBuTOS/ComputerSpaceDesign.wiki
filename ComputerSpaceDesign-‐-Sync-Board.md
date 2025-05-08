@@ -74,3 +74,5 @@ The two multiplexers at UG1 and UF1 are receiving the 4 bit values of all 4 coun
 
 The 16x16 area check already determined, that the actual raster position is in the area of a score/timer digit and which counter has to be displayed.
 The logic gates in the 7-Segment logic group are now determining if the raster position is within that 16x16 area at a pixel location, where a segment of the digit has to be displayed. At it's core, it is the 7448 at UD5 who translates the 4 bit counter value into signals for each segment of the 7-segment display. As a 7-segment display is only capable to properly process values from 0 to 9, values beyond 9 will result in unrecognizable output.
+
+![Screenshot 2025-05-08 151248](https://github.com/user-attachments/assets/ba39f3fc-79a2-4982-ac5c-7337e54caa35)
