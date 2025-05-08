@@ -30,7 +30,7 @@ Options for relays:
 * SPST Relay, Compac 2187 P/N 150-5, 5V DC Coil (or replacement with similar properties)
 * Alternative Relay, SPST, 5V DC Coil, **release-time >250µs with increased capacitance on C9** (e.g. 3.5µF for release-time of 3ms)
 * Optocoupler replacement
-* Bypassing Credit Management by pulling UE3:B pin 3 to ground (bodge wire on UE3:B from pin 3 to pin 7 (gnd), results on an all time present credit). In this case the components UH3, C9, C8, D19, Q13 and D15 are not ruquired and can remain unpopulated (note: as the IC's UD2 and UG2 host additional gates, that are used in other context, are still needed).
+* Bypassing Credit Management by pulling UE3:B pin 3 to ground (bodge wire on UE3:B from pin 3 to pin 7 (gnd), results on an all time present credit). In this case the components UH3, C9, C8, D19, Q13 and D15 are not required and can remain unpopulated (note: as the IC's UD2 and UG2 are hosting additional gates, that are used in other context, are still needed).
 
 # Start Condition
 
