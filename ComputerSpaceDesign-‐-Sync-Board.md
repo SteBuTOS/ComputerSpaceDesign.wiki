@@ -78,3 +78,7 @@ The logic gates in the 7-Segment logic group are now determining if the raster p
 ![Screenshot 2025-05-08 151248](https://github.com/user-attachments/assets/ba39f3fc-79a2-4982-ac5c-7337e54caa35)
 
 As a result of the circuit design, the digits have a size of 8 (width) by 16 (height) "pixels", with a line width of 2 pixels and are asymmetric along the vertical axis. For the same reasons, there is a space of 8 pixels between the tenth and the units of the timer display.
+
+# Test Pattern Generator
+
+A simple XOR-Gate at UA4:D is taking care of creating the test pattern. I derives it's input from the 4th bit of the horizontal and vertical sync counter. As those bits are alternating every 8 pixels, this results in an 8 x 8 "pixel" sized pattern.
