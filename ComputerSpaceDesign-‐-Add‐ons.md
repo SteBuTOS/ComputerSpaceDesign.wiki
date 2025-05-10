@@ -4,7 +4,7 @@
 
 ![CS-BackPlane_v1](https://github.com/user-attachments/assets/1fe11e18-9a57-4c12-82f7-86cf30524dcf)
 
-The connectors are described as follows (starting on the backplane PCB from the left to the right):
+The connectors are as follows (starting on the backplane PCB from the left to the right):
 
 ## Configuration DIP-Switches
 
