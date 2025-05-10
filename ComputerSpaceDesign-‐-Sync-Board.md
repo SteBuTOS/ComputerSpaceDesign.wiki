@@ -32,9 +32,9 @@ Options for relays:
 * Optocoupler replacement
 * Bypassing Credit Management by pulling UE3:B pin 3 to ground (bodge wire on UE3:B from pin 3 to pin 7 (gnd), results on an all time present credit). In this case the components UH3, C9, C8, D19, Q13, D15 and the relay are not required and can remain unpopulated (note: as the IC's UD2 and UG2 are hosting additional gates that are used in other context, they are still needed).
 
-# Start Condition
+# Start Conditions
 
-The start conditios are handled by UG2:C and UF2:A
+The start conditions are handled by UG2:C and UF2:A
 
 The start is triggered by the StartSwitch and additional conditions are retrieved from UE3:B pin 4 (HI if credit is present) and UG3:A pin 6 (HI if in attract mode).
 
