@@ -1,5 +1,17 @@
 # Backplane
 
+## Backplane Overview
+
+![CS-BackPlane_v1](https://github.com/user-attachments/assets/1fe11e18-9a57-4c12-82f7-86cf30524dcf)
+
+The connectors are described as follows (starting on the backplane PCB from the left to the right):
+
+## Configuration DIP-Switches
+
+- RPL: enable/ disable 2 plays per coin
+- 2PL: enable/ disable extented play in Hyperspace
+- TST: enable/ disable test pattern
+
 ## Control Panel connector
 
 The backplane board uses a 12 pin IDC connector for connection of the control panel.
