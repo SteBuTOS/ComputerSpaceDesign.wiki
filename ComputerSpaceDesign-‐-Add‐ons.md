@@ -14,7 +14,7 @@ The connectors are described as follows (starting on the backplane PCB from the 
 
 ## 5VDC-SB
 
-This 2 pin male pinhead connector provides 5VDC standby power. Those are available, even with a powered down PC PSU and unpowered PCB's. This can be handy to power low voltage maintenance tools, while all CS PCB's are safely powered down.
+This 2 pin male pinhead connector provides 5VDC standby power. Those are available, even with a powered down PC PSU and unpowered PCB's. This can be handy to power low voltage maintenance tools, while all CS PCB's are safely powered down. Watch indicated polarity!
 
 ## PSU
 
@@ -30,6 +30,9 @@ It provides...
 - board mounted switch to manually power-on the attached PSU
 - 2 pin male pinhead connector for door switch
 - LED for indication of stable power supply (controlled by attached PSU)
+
+## Cooling Fan power connectors
+There are two 2 pin male pinhead connectors with either 5VDC or 12VDC, intented for powering cooling fans. Watch indicated polarity!
 
 ## Control Panel connector
 
