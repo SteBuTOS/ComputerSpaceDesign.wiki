@@ -16,6 +16,16 @@ The connectors are described as follows (starting on the backplane PCB from the 
 
 This 2 pin male pinhead connector provides 5VDC standby power. Those are available, even with a powered down PC PSU and unpowered PCB's. This can be handy to power low voltage maintenance tools, while all CS PCB's are safely powered down.
 
+## PSU
+
+Standard 24 pin Molex connector with a compatible pin layout for PC power supply units.
+It provides...
+- 5VDC
+- 12VDC
+- 5VDC stand-by
+- connectivity for power switch
+- connectivity for power-on LED indicator
+
 ## Control Panel connector
 
 The backplane board uses a 12 pin IDC connector for connection of the control panel.
