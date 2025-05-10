@@ -35,3 +35,11 @@ The duplication of the saucer is as simple as it is fascinating:
 On the motion board, UA3 pin 11 is connected to UD3 pin 11 instead of UE3 pin 11. AU3 is a big NAND gate that generates the SaucerEnable signal. While normaly only the 4 most significant bits of the vertical and horizontal counters are used to generate the SaucerEnable (and also RocketEnable) signal, they made a tiny change und used for the saucer instead of bits 5, 6, 7 and 8 the bits 4, 5, 6 and 7. This causes the that the 4 bit pattern appears twice over the span of 256 vertival lines instead of just one time. But, it takes away one bit of the lower part, which is used for the select lines for the saucer shape. Therefore just a height of 8 pixels possible.
 
 The saucer has a perfect semetrical shape on the vertical and the horizontal axis. Therefore the h-mirroring and the v-mirroring that modifies the address lines for the rocket have no visual impact for the saucer, which reduces complexity in the circuitry that otherwise would be necessary in addition.
+
+# Oscilator for Animation and Thrust/ Rotate Input Delay
+
+Without reasonable delay of the thrust and rotation Inputs, coming directly from the switches at the control panel, the impact would be unreasonable fast, render the game controls unusable. In the schematic, the thrust Input can be seen directly combined with the oscilator output at UF3:B.
+
+Via "ResetA" the oscilator signal is also connected to UF6 pin 9 and UE5:B pin 6 where it is slowing down the rotate switch inputs.
+
+Furthermore the oscilator is slowing down and controlling the rocket flame animation via UE1:B and UE1:A.
