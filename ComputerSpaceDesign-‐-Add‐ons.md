@@ -12,6 +12,10 @@ The connectors are described as follows (starting on the backplane PCB from the 
 - 2PL: enable/ disable extented play in Hyperspace
 - TST: enable/ disable test pattern
 
+## 5VDC-SB
+
+This 2 pin male pinhead connector provides 5VDC standby power. Those are available, even with a powered down PC PSU and unpowered PCB's. This can be handy to power low voltage maintenance tools, while all CS PCB's are safely powered down.
+
 ## Control Panel connector
 
 The backplane board uses a 12 pin IDC connector for connection of the control panel.
