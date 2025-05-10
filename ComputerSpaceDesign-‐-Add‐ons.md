@@ -45,7 +45,19 @@ There are two 2 pin male pinhead connectors with either 5VDC or 12VDC, intented 
 ## Coin Counter Connector
 The connector uses 12VDC from the external power supply and the signaling, coming from CS sync board.
 
-## RCA Connector
+## Audio/Video connectivity
+There are two alternative options for connecting audio and video signals. Both sharing the same signal source, just providing different connector types.
+
+### 3pin male pinhead connector, labeled V-A-C
+- V: Video signal (color code violet/black)
+- A: Audio signal (color code blue)
+- C: Common ground (color code violet)
+
+### RCA Connector
+The RCA connector provides connectivity for 3 chinch plugs:
+- top-most: Video signal
+- middle: Audio signal
+- bottom-most: Audio signal (same as the middle one, supports provision of mono sound to both stereo speakers)
 
 This specific type of RCA connector was choosen because of its small footprint that is preferable, considering the limited space on the backplane PCB. However, it seems to be rare and might be difficult to source.
 
@@ -59,7 +71,8 @@ In case of doubt, here is a reference photo of the relevant type:
 
 ![CS-BackPlane_RCAscaled](https://github.com/user-attachments/assets/0ed74ec1-1267-452a-8b15-1517e7bcd797)
 
-(work in progress)
+## 12VDC-Output
+It is possible to power a 12VDC (LCD) monitor. The 12VDC are comming directly from the attached PSU, from a 12VDC rail that exclusively used for this purpose. Make sure, that the power consumption remains within the limits of the PSU and take care of correct polarity!
 
 # Relay Replacement
 
