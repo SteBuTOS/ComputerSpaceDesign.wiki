@@ -1,5 +1,7 @@
 # Backplane
 
+## Control Panel connector
+
 The backplane board uses a 12 pin IDC connector for connection of the control panel.
 The pin-layout is as follows (birds-eye view in direction to the top-side of the backplane PCB):
 
@@ -16,5 +18,17 @@ The internal IR LED requires an 360 Ohm resistor to adapt the 5VDC of the CS syn
 Therefore the orientation of the relay replacement board, relative to the sync-board is importand and must be as follows:
 
 ![Screenshot 2025-05-08 110834](https://github.com/user-attachments/assets/c0534767-2175-4a24-a800-1a37dc0f4948)
+
+# Test Harness
+
+Unfortunately, as the test harness PCB is designed, sticking out on the left side of the upright CS-PCB stack, it is only compatible with the backplane PCB that is also published on this Github repository.
+
+![CS-TestHarness_Photo](https://github.com/user-attachments/assets/8c8349b5-c29c-4a76-b712-6300862222ce)
+
+The harness ist tested and works fine with wire lengths of approximately 500 mm (~ 20 inches).
+It is highly recommended, to double check the matching of a single line between the test harness PCB and the connector with a multimeter in continuity mode. In addition, there should be a clear indicator for the connectors orientation (e.g. using a different color for at least one wire isolation on connector pin 1).
+
+![Screenshot 2025-05-10 132906](https://github.com/user-attachments/assets/a236355c-c335-43c2-b078-6bb01bd1bc75)
+
 
 (work in progress)
