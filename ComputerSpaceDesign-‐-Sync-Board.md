@@ -81,4 +81,4 @@ As a result of the circuit design, the digits have a size of 8 (width) by 16 (he
 
 # Test Pattern Generator
 
-A simple XOR-Gate at UA4:D is taking care of creating the test pattern. I derives it's input from the 4th bit of the horizontal and vertical sync counter. As those bits are alternating every 8 pixels, this results in an 8 x 8 "pixel" sized pattern.
+A simple XOR-Gate at UA4:D is taking care of creating the test pattern. I derives it's input from the 4th bit of the horizontal and vertical sync counter. As those bits are alternating every 8 counts, this results in an 8 x 8 "pixel" sized pattern.
