@@ -82,3 +82,9 @@ As a result of the circuit design, the digits have a size of 8 (width) by 16 (he
 # Test Pattern Generator
 
 A simple XOR-Gate at UA4:D is taking care of creating the test pattern. I derives it's input from the 4th bit of the horizontal and vertical sync counter. As those bits are alternating every 8 counts, this results in an 8 x 8 "pixel" sized pattern.
+
+# Starfield Generator
+
+The challenge with generating a startfield background is, that it should look random, while it shouldn't be really random. With real randomness, there would be no consistency of stars between each generated frame, resulting in an very fast, almost unrecognizable flickering. It would appear like a very dim white noise in the background, rather than constant background. Side note: if you watch carefully the different gameplay recordings and screenshots available on the internet, it becomes obvious, that the pattern is always identical on every machine, in every game.
+
+That challange was resolved by a constant counting logic inbetween every star for every frame. This is achieved with a counter chain, consisting of ED6 and UE6 (both 74161). The trick is, that the start of counting gets initialized with a set of bits of the horizontal and vertical sync counters that are choosen randomly (while the bit selection is fixed by circuitry). The random order of those input bits, results in varying number of counts/distances between each star, depending on the horizontal and vertical counter at the point in time, when the starfield generators counter reaches is max and roles over, getting initialized again. Due to the fact, that sync counting starts with every frame from the same starting point, the resulting starfield counting is repeated in the same manner, resulting in the same pattern for each frame.
