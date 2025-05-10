@@ -6,6 +6,8 @@ There are some basics, that help a lot to getting along with the understanding o
 * Logic gates/ boolean operations
 * Basic circuit design symbols
 
+(additional pages of the Wiki are available using the navigation on the right side of this page)
+
 The book "The Textbook of Video Game Logic, Vol. 1" covers some of this topics.
 
 A PDF copy can be downloaded at:
