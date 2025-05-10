@@ -26,6 +26,11 @@ It provides...
 - connectivity for power switch
 - connectivity for power-on LED indicator
 
+## Power switches and power indicator LED
+- board mounted switch to manually power-on the attached PSU
+- 2 pin male pinhead connector for door switch
+- LED for indication of stable power supply (controlled by attached PSU)
+
 ## Control Panel connector
 
 The backplane board uses a 12 pin IDC connector for connection of the control panel.
