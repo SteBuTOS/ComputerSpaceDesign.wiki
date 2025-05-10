@@ -19,6 +19,20 @@ Therefore the orientation of the relay replacement board, relative to the sync-b
 
 ![Screenshot 2025-05-08 110834](https://github.com/user-attachments/assets/c0534767-2175-4a24-a800-1a37dc0f4948)
 
+## RCA Connector
+
+This specific type of RCA connector, because of its small footprint that is preferable considering the limited space on the backplane PCB. However, it seems to be rare and might be difficult to source.
+
+Some potential sources as of 2025-05 are
+- Elecbee.com
+- Alibaba
+- AliExpress
+- eBay
+
+In case of doubt, here is a reference photo of the relevant type:
+
+![CS-BackPlane_RCAscaled](https://github.com/user-attachments/assets/0ed74ec1-1267-452a-8b15-1517e7bcd797)
+
 # Test Harness
 
 Unfortunately, as the test harness PCB is designed, sticking out on the left side of the upright CS-PCB stack, it is only compatible with the backplane PCB that is also published on this Github repository.
