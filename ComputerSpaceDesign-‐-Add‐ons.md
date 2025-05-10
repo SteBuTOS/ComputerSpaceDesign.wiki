@@ -9,7 +9,7 @@ The pin-layout is as follows (birds-eye view in direction to the top-side of the
 
 ## RCA Connector
 
-This specific type of RCA connector, because of its small footprint that is preferable considering the limited space on the backplane PCB. However, it seems to be rare and might be difficult to source.
+This specific type of RCA connector was choosen because of its small footprint that is preferable, considering the limited space on the backplane PCB. However, it seems to be rare and might be difficult to source.
 
 Some potential sources as of 2025-05 are
 - Elecbee.com
