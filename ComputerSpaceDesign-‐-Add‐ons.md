@@ -12,6 +12,14 @@ The connectors are described as follows (starting on the backplane PCB from the 
 - 2PL: enable/ disable extented play in Hyperspace
 - TST: enable/ disable test pattern
 
+
+## Control Panel connector
+
+The backplane board uses a 12 pin IDC connector for connection of the control panel.
+The pin-layout is as follows (birds-eye view in direction to the top-side of the backplane PCB):
+
+![Screenshot 2025-05-08 105209](https://github.com/user-attachments/assets/c8edc915-32c9-4881-a7f4-83b1580c9fbd)
+
 ## 5VDC-SB
 
 This 2 pin male pinhead connector provides 5VDC standby power. Those are available, even with a powered down PC PSU and unpowered PCB's. This can be handy to power low voltage maintenance tools, while all CS PCB's are safely powered down. Watch indicated polarity!
@@ -34,12 +42,8 @@ It provides...
 ## Cooling Fan power connectors
 There are two 2 pin male pinhead connectors with either 5VDC or 12VDC, intented for powering cooling fans. Watch indicated polarity!
 
-## Control Panel connector
-
-The backplane board uses a 12 pin IDC connector for connection of the control panel.
-The pin-layout is as follows (birds-eye view in direction to the top-side of the backplane PCB):
-
-![Screenshot 2025-05-08 105209](https://github.com/user-attachments/assets/c8edc915-32c9-4881-a7f4-83b1580c9fbd)
+## Coin Counter Connector
+The connector uses 12VDC from the external power supply and the signaling, coming from CS sync board.
 
 ## RCA Connector
 
