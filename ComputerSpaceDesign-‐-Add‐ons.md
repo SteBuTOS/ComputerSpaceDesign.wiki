@@ -12,6 +12,8 @@ The connectors are as follows (starting on the backplane PCB from the left to th
 - 2PL: enable/ disable extented play in Hyperspace
 - TST: enable/ disable test pattern
 
+As you might have noticed, there is a mismatch between the labeling and the actual function.
+To prevent any confustion: the RPL and 2PL labels on the backplane PCB are wrong, this documentation is right. This will be fixed in a follow-up version of the design files.
 
 ## Control Panel connector
 
