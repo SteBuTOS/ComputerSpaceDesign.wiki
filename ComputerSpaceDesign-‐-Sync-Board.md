@@ -81,7 +81,9 @@ As a result of the circuit design, the digits have a size of 8 (width) by 16 (he
 
 # Test Pattern Generator
 
-A simple XOR-Gate at UA4:D is taking care of creating the test pattern. I derives it's input from the 4th bit of the horizontal and vertical sync counter. As those bits are alternating every 8 counts, this results in an 8 x 8 "pixel" sized pattern.
+A simple XOR-Gate at UA4:D is taking care of creating the test pattern. It derives it's input from the 4th bit of the horizontal and vertical sync counter. As those bits are alternating every 8 counts, this results in an 8 x 8 "pixel" sized pattern.
+
+Side note: The video signal mixer section has two distinct areas, one for normal (non-inverted) display and another one for "Hyperspace" (inverted) display. The test pattern is only provided and mixed to/into the non-inverted mixer, so don't expect a test pattern in Hyperspace.
 
 # Starfield Generator
 
