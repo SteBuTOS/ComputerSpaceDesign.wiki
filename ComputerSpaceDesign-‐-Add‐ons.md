@@ -93,6 +93,7 @@ Unfortunately, as the test harness PCB is designed, sticking out on the left sid
 ![CS-TestHarness_Photo](https://github.com/user-attachments/assets/8c8349b5-c29c-4a76-b712-6300862222ce)
 
 The harness ist tested and works fine with wire lengths of approximately 500 mm (~ 20 inches).
-It is highly recommended, to double check the matching of a single line between the test harness PCB and the connector with a multimeter in continuity mode. In addition, there should be a clear indicator for the connectors orientation (e.g. using a different color for at least one wire isolation on connector pin 1).
+
+It is highly recommended, to double check the matching of each single line between the test harness PCB and the connector with a multimeter in continuity mode. In addition, there should be a clear indicator for the connectors orientation (e.g. using a different color for at least one wire isolation on connector pin 1). This is important as mismatching lines and/or wrongly attached card edge connector could cause damage to the boards/commponents.
 
 ![Screenshot 2025-05-10 132906](https://github.com/user-attachments/assets/a236355c-c335-43c2-b078-6bb01bd1bc75)
