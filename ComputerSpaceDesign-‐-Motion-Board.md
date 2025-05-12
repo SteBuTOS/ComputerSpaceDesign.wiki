@@ -26,8 +26,8 @@ On CS, this is mainly the job of the horizontal and vertical sync counters on th
 
 The idea of drifting counters is an intentional asynchronity between the position counters of the moving objects, relative to the sync counters.
 It is like a race of the two different counters, so if...
-- the counter of the moving object has less counts then the sync counter, it finishes counting earlier, which results in a position of the moving object, relative to the static image, more to the left.
-- the counter of the moving object has more counts then the sync counter, it finishes counting later, which results in a postion of the moving object, relative to the static image, more to the right.
+- the counter of the moving object has to process less counts then the sync counter to finish a line (horizontally) or frame (vertically), it finishes counting earlier, which results in a position of the moving object, relative to the static image, more to the left.
+- the counter of the moving object has to process more counts then the sync counter to finish a line (horizontally) or frame (vertically), it finishes counting later, which results in a postion of the moving object, relative to the static image, more to the right.
 
 As long as the counter/timing differential remains the same, the counting delays (or advances) of the moving objects are accumulating, which results in an ongoing motion. 
 
