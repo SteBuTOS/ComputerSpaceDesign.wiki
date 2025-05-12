@@ -22,7 +22,7 @@ Vertical Sync: Tells the beam, "Alright, you've drawn all the lines and reached 
 
 So generating a composite video signal is very much about timing. The circuitry that is generating a valid video signal must adjust the voltage level at the right time to either "paint" a dot or to signal an end of line (H-sync) or the end of the frame (V-Sync).
 
-On CS, this is mainly the job of the horizontal and vertical sync counters on the sync board. All static objects, like starfield and counter/timer digits, and also the H-sync and V-sync signal are counted and generated there. It is necessary, that the counting is advancing with the right speed, so that the last "pixel" of a line is generated, when the indepentently advancing beam on the CRT is reaching the end of the line. This is, why an accurated value for the clock crystal is so importand (on CS it is a 5.82 MHz crystal).
+On CS, this is mainly the job of the horizontal and vertical sync counters on the sync board. All static objects, like starfield and counter/timer digits, and also the H-sync and V-sync signal are counted and generated there. It is necessary, that the counting is advancing with the right speed, so that the last "pixel" of a line is generated, when the indepentently advancing beam on the CRT is reaching the end of the line. This is, why an accurate value for the clock crystal is so importand (on CS it is a 5.82 MHz crystal).
 
 The idea of drifting counters is an intentional asynchronity between the position counters of the moving objects, relative to the sync counters.
 It is like a race of the two different counters, so if
