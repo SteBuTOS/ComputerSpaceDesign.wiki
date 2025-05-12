@@ -38,8 +38,24 @@ The saucer has a perfect semetrical shape on the vertical and the horizontal axi
 
 # Oscilator for Animation and Thrust/ Rotate Input Delay
 
-Without reasonable delay of the thrust and rotation Inputs, coming directly from the switches at the control panel, the impact would be unreasonable fast, render the game controls unusable. In the schematic, the thrust Input can be seen directly combined with the oscilator output at UF3:B.
+Without reasonable delay of the thrust and rotation Inputs, comming directly from the switches at the control panel, the impact would be unreasonable fast, render the game controls unusable. In the schematic, the thrust Input can be seen directly combined with the oscilator output at UF3:B.
 
 Via "ResetA" the oscilator signal is also connected to UF6 pin 9 and UE5:B pin 6 where it is slowing down the rotate switch inputs.
 
 Furthermore the oscilator is slowing down and controlling the rocket flame animation via UE1:B and UE1:A.
+
+# Left Turn Condition
+
+The left turn is directly triggered by the left turn switch that is comming from the control panel, but delayed by the oscilator signal, coming from "ResetA" into UE5:B pin 5. Only if the rotate left switch is pressed and UE5:B receives an oscilator pulse, the vector counter at UE4 gets decremented by one.
+
+# Right Turn Condition
+
+The right turn has two different triggers:
+- The right turn switch is pressed and an oscilator pulse is received on UF6 pin 9 (similar to the left rotation) or
+- A "Spin" signal is triggered by the collision detection and the spin oscilator is providing a pulse (UF2 and C29).
+
+# Horizontal and Vertical Velocity
+
+Triggered by the delayed thrust input, a horizontal and vertical velocity counter is adjusted at UH4 (vertical) and UJ4 (horizontal).
+The counter adjustment for both axis depends on the actual rocket vector and the related counter at UE4 and UE3. 
+The counter values get translated into 3 bit velocity values and an direction signal by an array of logical gates. Those information are forwarded to the motion board via the backplane, where they are used to adjust the position counter chain for the rocket sprite.
