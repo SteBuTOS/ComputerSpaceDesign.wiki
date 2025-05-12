@@ -25,7 +25,7 @@ So generating a composite video signal is very much about timing. The circuitry 
 On CS, this is mainly the job of the horizontal and vertical sync counters on the sync board. All static objects, like starfield and counter/timer digits, and also the H-sync and V-sync signal are counted and generated there. It is necessary, that the counting is advancing with the right speed, so that the last "pixel" of a line is generated, when the indepentently advancing beam on the CRT is reaching the end of the line. This is, why an accurate value for the clock crystal is so importand (on CS it is a 5.82 MHz crystal).
 
 The idea of drifting counters is an intentional asynchronity between the position counters of the moving objects, relative to the sync counters.
-It is like a race of the two different counters, so if
+It is like a race of the two different counters, so if...
 - the counter of the moving object has less counts then the sync counter, it finishes counting earlier, which results in a position of the moving object, relative to the static image, more to the left.
 - the counter of the moving object has more counts then the sync counter, it finishes counting later, which results in a postion of the moving object, relative to the static image, more to the right.
 
