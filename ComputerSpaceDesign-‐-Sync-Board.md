@@ -97,9 +97,9 @@ This challenge was solved by using constant counting logic between each star for
 Let's clarify the name convention in the schematics first:
 - RocketEnable: the sprite of the rocket is present at the actual location of the raster beam/ sync-counter. The signal is derived from the 4 most significant bits of the rockets horizontal and vertical counter on the motion board and represents an area of 16 x 16 pixels.
 - SaucerEnable: one of both saucer sprites is present at the actual location of the raster beam/ sync-counter. The signal is derived from the 4 most significant bits of the saucers horizontal counter and from bits 4, 5, 6 and 7 of the saucers vertical counter on the motion board. Due to the saucers duplication logic, it represents of 16 pixels width and 8 pixels height.
-- RocketVideo: at the actual location of the raster beam/ sync-counter a pixel of the rocket sprite is present and have to be displayed
-- SaucerVideo: at the actual location of the raster beam/ sync-counter a pixel of one of both saucer sprites is present ahd have to be displayed.
-- RocketMissileVideo: as the missiles have just a dimension of 1 x 1 pixels, this indicate the presence of the rocket missile and is also used to signal the drawing of the missile.
+- RocketVideo: at the actual location of the raster beam/ sync-counter a pixel of the rocket sprite is present and has to be displayed
+- SaucerVideo: at the actual location of the raster beam/ sync-counter a pixel of one of both saucer sprites is present and has to be displayed.
+- RocketMissileVideo: as the missiles have just a dimension of 1 x 1 pixels, this indicate the presence of the rocket missile and is also used to signal the drawing of the missiles pixel.
 - SaucerMissileVideo: same as with RocketMissileVideo, just applies for the saucer missile.
 
 Some simple AND gates are used, to check if the shapes (whole area, regardless of an actual pixel) are overlapping at the actual raster position and trigger a collision
