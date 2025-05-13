@@ -1,6 +1,6 @@
 # Overview
 
-![cs_pcb_docu-sync_v2](https://github.com/user-attachments/assets/d0ee0a4b-81a5-46db-8582-0976fcd622c2)
+![cs_pcb_docu-sync_v3](https://github.com/user-attachments/assets/d53cdef4-23ef-4e6c-9da6-127559b14181)
 
 # Credit Management
 * The presence of a credit is indicated as long as the relay switch is closed. It will become closed initially, as soon as the coin switch gets triggered, and held closed as long as Q13 receives a high signal on it's base. As soon as the base signal goes to low, the power supply for the relay coil collapses, allowing the relay-switch to open up again.
