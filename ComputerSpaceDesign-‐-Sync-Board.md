@@ -115,7 +115,7 @@ Because the conditions that led to a collision detection might be already gone w
 - UD3:A -> memorizes Saucer hit by RocketMissile
 - UD3:B -> memorizes Rocket hit by SaucerMissile
 
-Folluw-up activities triggered by the collision detections are
+Follow-up activities triggered by the collision detections are
 
 - Spinning of rocket shape
 - Flickering screen (rapid change between normal and inverted image)
