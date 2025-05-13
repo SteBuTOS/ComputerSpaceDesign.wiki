@@ -102,7 +102,7 @@ Let's clarify the name convention in the schematics first:
 - RocketMissileVideo: as the missiles have just a dimension of 1 x 1 pixels, this indicate the presence of the rocket missile and is also used to signal the drawing of the missiles pixel.
 - SaucerMissileVideo: same as with RocketMissileVideo, just applies for the saucer missile.
 
-Some simple AND gates are used, to check if the shapes (whole area, regardless of an actual pixel) are overlapping at the actual raster position and trigger a collision
+Some simple AND gates are used, to check if the shapes (whole sprite area, regardless of an actual pixel) are overlapping at the actual raster position and trigger a collision
 - UE2:C pin 10 -> Rocket hit by SaucerMissile
 - UE2:D pin 13 -> Saucer hit by RocketMissile
 - UE2:A pin  1 -> Rocket with Saucer collision
