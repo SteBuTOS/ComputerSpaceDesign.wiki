@@ -62,7 +62,7 @@ Note: On the sync board, edge connector J5-16 (CoinCounter1) would normaly provi
 
 ## 16x16 Area Check
 
-An array of logic gates uses the horizontal and vertical counters as input, to check, if the actual raster position is at a spot, where either a score or a timer digit has to be displayed. It also determines which counters value should be visualized and provides that information as select lines A and B to the multiplexers at UG1 and UF1.
+An array of logic gates uses the horizontal and vertical sync counters as input, to check, if the actual raster position is at a spot, where either a score or a timer digit has to be displayed. It also determines which counters value should be visualized and provides that information as select lines A and B to the multiplexers at UG1 and UF1.
 
 ![Screenshot 2025-05-08 152844](https://github.com/user-attachments/assets/412a55f3-2913-4390-8c79-0e7714adbd9b)
 
