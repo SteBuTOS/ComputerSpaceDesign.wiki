@@ -120,7 +120,7 @@ Folluw-up activities triggered by the collision detections are
 - Spinning of rocket shape
 - Flickering screen (rapid change between normal and inverted image)
 - Explosion sound at the memory/sound-board
-- Ehancing score counters
+- Adhancing score counters
 
 The area indicated as Collision Execution consists also of an oscilator circuitry for timing of previos mentioned activities.
 
