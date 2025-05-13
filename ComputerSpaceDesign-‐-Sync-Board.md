@@ -101,3 +101,26 @@ Let's clarify the name convention in the schematics first:
 - SaucerVideo: at the actual location of the raster beam/ sync-counter a pixel of one of both saucer sprites is present ahd have to be displayed.
 - RocketMissileVideo: as the missiles have just a dimension of 1 x 1 pixels, this indicate the presence of the rocket missile and is also used to signal the drawing of the missile.
 - SaucerMissileVideo: same as with RocketMissileVideo, just applies for the saucer missile.
+
+Some simple AND gates are used, to check if the shapes (whole area, regardless of an actual pixel) are overlapping at the actual raster position and trigger a collision
+- UE2:C pin 10 -> Rocket hit by SaucerMissile
+- UE2:D pin 13 -> Saucer hit by RocketMissile
+- UE2:A pin  1 -> Rocket with Saucer collision
+
+# Collision Execution
+
+Because the conditions that led to a collision detection might be already gone with the next frame, the events have to be memorized for further execution of follow-up activities in some 7474 flip-flops.
+
+- UD2:B -> memorizes Rocket with Saucer collision
+- UD3:A -> memorizes Saucer hit by RocketMissile
+- UD3:B -> memorizes Rocket hit by SaucerMissile
+
+Folluw-up activities triggered by the collision detections are
+
+- Spinning of rocket shape
+- Flickering screen (rapid change between normal and inverted image)
+- Explosion sound at the memory/sound-board
+- Ehancing score counters
+
+The area indicated as Collision Execution consists also of an oscilator circuitry for timing of previos mentioned activities.
+
