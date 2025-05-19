@@ -20,7 +20,7 @@ Be aware of the different package-types and double check the right pin alignment
 
 # IC's
 
-(work in progress)
+The original boards used TTL-types. While LS-Types should work in general, there are reports that indicate issues, using 74LS161 on the motion board. At the time of this writing, there is no information regarding experience using HS-types available.
 
 # Relay
 
