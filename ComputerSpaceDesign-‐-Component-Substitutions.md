@@ -24,4 +24,11 @@ Be aware of the different package-types and double check the right pin alignment
 
 # Relay
 
+The default circuit design requires a SPST Relay with a release time of 250µs or faster to work properly.
+
+Options for relays:
+* SPST Relay, Compac 2187 P/N 150-5, 5V DC Coil (or replacement with similar properties)
+* Alternative Relay, SPST, 5V DC Coil, **release-time >250µs with increased capacitance on C9** (e.g. 3.5µF for release-time of 3ms)
+* Optocoupler replacement
+* Bypassing Credit Management by pulling UE3:B pin 3 to ground (bodge wire on UE3:B from pin 3 to pin 7 (gnd), results on an all time present credit).
 (work in progress)
