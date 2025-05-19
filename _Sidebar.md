@@ -4,3 +4,4 @@
 > [ComputerSpaceDesign - Mem/Sound Board](https://github.com/SteBuTOS/ComputerSpaceDesign/wiki/ComputerSpaceDesign-%E2%80%90-Memory-Sound-Board)
 > [ComputerSpaceDesign - Cheat "Codes"](https://github.com/SteBuTOS/ComputerSpaceDesign/wiki/ComputerSpaceDesign-%E2%80%90-Cheat-%22Codes%22)
 > [ComputerSpaceDesign - Add-ons](https://github.com/SteBuTOS/ComputerSpaceDesign/wiki/ComputerSpaceDesign-%E2%80%90-Add%E2%80%90ons)
+> [ComputerSpaceDesign - Component Substitutions](https://github.com/SteBuTOS/ComputerSpaceDesign/wiki/ComputerSpaceDesign-%E2%80%90-Component-Substitutions)
