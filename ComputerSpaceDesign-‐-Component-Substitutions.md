@@ -2,7 +2,7 @@ As some of the original components are difficult to source, here is a list of kn
 
 # Capacitors
 
-The majority of relevant capacitors are still easy to source. However, some values are quite rare and difficult to source.
+The majority of relevant capacitors are still easy to source. However, this might not be the case for every capacitance value.
 As a rule of thumb, a substitute capacitor should have at least the nominal voltage rating, higher voltage ratings are uncritical. For the capacitance value, a daviation of approximately +- 20% should still be fine. For all capacitors that are indicated in the schematics as decoupling/ filtering capacitors, a (slightly) higher value is even better. One example is the 200nF capacitor, which was sucessfully replaced with an 220nF value without issues.
 
 (work in progress)
