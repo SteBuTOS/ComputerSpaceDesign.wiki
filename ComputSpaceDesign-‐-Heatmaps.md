@@ -2,7 +2,7 @@
 
 Some heatemaps for comparison.
 The images where taken after at least 10 minutes of operation time (including short game play).
-PCP's are with edge connector to the right side on all images. All temperaturs are in degrees Celsius.
+PCB's are with edge connector to the right side on all images. All temperaturs are in degrees Celsius.
 
 ## Sync-Board
 
