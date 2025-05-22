@@ -10,7 +10,8 @@ On all images boards are oriented with edge connector to the right side.
 
 ## Motion-Board
 
-![HM20250522124523](https://github.com/user-attachments/assets/1a1adc8d-a2eb-42cb-95ab-daef60304148)
+![HM20250522124841](https://github.com/user-attachments/assets/b6e74c15-6dcf-4209-a45c-ff5fdaf41bb9)
 
 ## Memory/Sound-Board
 
+![HM20250522124523](https://github.com/user-attachments/assets/1a1adc8d-a2eb-42cb-95ab-daef60304148)
