@@ -103,3 +103,5 @@ It is highly recommended, to double check the matching of each single line betwe
 Have a read of the prerelease documentation, while final tests are ongoing:
 
 https://github.com/SteBuTOS/ComputerSpaceDesign/blob/master/Add-ons/CS-Controller/CS-Controller_manual_prerelease.pdf
+
+![CS-Controller_real](https://github.com/user-attachments/assets/91b899c4-e113-4c57-8388-7046b2db0499)
