@@ -100,8 +100,19 @@ It is highly recommended, to double check the matching of each single line betwe
 
 # Handheld Controller for Test Environment
 
-Have a read of the prerelease documentation, while final tests are ongoing:
+A handheld controller for test environments is available. It uses a 12 pin IDC connector that is pin-compatible with the backplane PCB that was released earlier in this repository.
 
-https://github.com/SteBuTOS/ComputerSpaceDesign/blob/master/Add-ons/CS-Controller/CS-Controller_manual_prerelease.pdf
+The custom PCB for the controller can be found under /Add-ons/CS-Controller
+
+The STL-files for 3D-printing of the case can be found at
+https://www.printables.com/model/1520860-computer-space-handheld-controller
+
+Build instructions can be found here:
+https://github.com/SteBuTOS/ComputerSpaceDesign/blob/master/Add-ons/CS-Controller/CS-Controller_manual_v1.pdf
 
 ![CS-Controller_real](https://github.com/user-attachments/assets/91b899c4-e113-4c57-8388-7046b2db0499)
+
+Some Cinch Jones Beau to IDC type adapter would allow to connect the handheld controller directly to the native CS connector without backplane PCB.
+This is work in progress and will be earliest available around February 2026.
+
+<img width="767" height="521" alt="CS-ControllerAdapter" src="https://github.com/user-attachments/assets/4bcdd979-7743-4957-8359-3254d74cb86e" />
