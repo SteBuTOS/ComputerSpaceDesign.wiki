@@ -105,9 +105,11 @@ A handheld controller for test environments is available. It uses a 12 pin IDC c
 The custom PCB for the controller can be found under /Add-ons/CS-Controller
 
 The STL-files for 3D-printing of the case can be found at
+
 https://www.printables.com/model/1520860-computer-space-handheld-controller
 
 Build instructions can be found here:
+
 https://github.com/SteBuTOS/ComputerSpaceDesign/blob/master/Add-ons/CS-Controller/CS-Controller_manual_v1.pdf
 
 ![CS-Controller_real](https://github.com/user-attachments/assets/91b899c4-e113-4c57-8388-7046b2db0499)
