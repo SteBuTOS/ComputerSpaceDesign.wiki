@@ -117,4 +117,3 @@ https://github.com/SteBuTOS/ComputerSpaceDesign/blob/master/Add-ons/CS-Controlle
 Some Cinch Jones Beau to IDC type adapter would allow to connect the handheld controller directly to the native CS connector without backplane PCB.
 This is work in progress and will be earliest available around February 2026.
 
-<img width="767" height="521" alt="CS-ControllerAdapter" src="https://github.com/user-attachments/assets/4bcdd979-7743-4957-8359-3254d74cb86e" />
