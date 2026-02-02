@@ -83,6 +83,14 @@ In the next section, the circuitry determines if the raster position is either w
 
 <img width="794" height="671" alt="CS-Sync_16x16-Digits_timerH14H15V9" src="https://github.com/user-attachments/assets/cc133756-2200-4626-8553-ff003fa0cac5" />
 
+Finaly all previous checks are summarized in UA5:C and UC5:C to determine the select lines A and B that are used by both multiplexers at UG1 and UF1. The section also determines if the raster position is in any of the 4 blocks where a digit has to be displayed, so the digit's segments output (see later) can be switched on or off.
+
+UF5:A pin 6 -> (0 if timer visible) -> select line B
+UA5:C pin 8 -> (0 if timer tenth or saucer) -> select line A
+UC5:C pin 8 -> (any digit visible) -> enable digit output (used at UA5:B)
+
+<img width="455" height="618" alt="CS-Sync_16x16-Digits_summary" src="https://github.com/user-attachments/assets/d14b3dfa-73bd-44a8-bbad-955b8ed94360" />
+
 ## Counter Selection
 
 The two multiplexers at UG1 and UF1 are receiving the 4 bit values of all 4 counters for saucer score, rocket score and timer (units and tenth). It selects the 4 bits of just one counter, depending on the select lines that where provided by the 16x16 area check and forwards the 4 bits of the selected counter to the 7-segment logic section.
