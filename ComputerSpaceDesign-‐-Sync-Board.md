@@ -85,9 +85,9 @@ In the next section, the circuitry determines if the raster position is either w
 
 Finaly all previous checks are summarized in UA5:C and UC5:C to determine the select lines A and B that are used by both multiplexers at UG1 and UF1. The section also determines if the raster position is in any of the 4 blocks where a digit has to be displayed, so the digit's segments output (see later) can be switched on or off.
 
-UF5:A pin 6 -> (0 if timer visible) -> select line B
-UA5:C pin 8 -> (0 if timer tenth or saucer) -> select line A
-UC5:C pin 8 -> (any digit visible) -> enable digit output (used at UA5:B)
+* UF5:A pin 6 -> (0 if timer visible) -> select line B
+* UA5:C pin 8 -> (0 if timer tenth or saucer) -> select line A
+* UC5:C pin 8 -> (any digit visible) -> enable digit output (used at UA5:B)
 
 <img width="455" height="618" alt="CS-Sync_16x16-Digits_summary" src="https://github.com/user-attachments/assets/d14b3dfa-73bd-44a8-bbad-955b8ed94360" />
 
