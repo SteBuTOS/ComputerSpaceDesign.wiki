@@ -91,6 +91,10 @@ Finaly all previous checks are summarized in UA5:C and UC5:C to determine the se
 
 <img width="455" height="618" alt="CS-Sync_16x16-Digits_summary" src="https://github.com/user-attachments/assets/d14b3dfa-73bd-44a8-bbad-955b8ed94360" />
 
+A spreadsheet was used to breakdown, analyse and simulate the 16x16 logic:
+<img width="1763" height="644" alt="CS-Sync_16x16-Digits_spreadsheet" src="https://github.com/user-attachments/assets/571abf06-03fa-4e6e-89eb-ac599e92ac49" />
+
+
 ## Counter Selection
 
 The two multiplexers at UG1 and UF1 are receiving the 4 bit values of all 4 counters for saucer score, rocket score and timer (units and tenth). It selects the 4 bits of just one counter, depending on the select lines that where provided by the 16x16 area check and forwards the 4 bits of the selected counter to the 7-segment logic section.
