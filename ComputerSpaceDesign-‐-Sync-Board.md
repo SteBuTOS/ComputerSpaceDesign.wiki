@@ -69,7 +69,7 @@ An array of logic gates uses the horizontal and vertical sync counters as input,
 
 In the first section UC4:D, UB5:C, UE5:A, UC4:C and UE5:B are used to check if the actual raster position is either in the first visible half of either horizontal block column 14 or 15, by using the bits 4, 5, 6, 7 and 8 of the horizontal sync counter. UA5:D pin 13 is low, if the raster position is in block column 14th first visible half, it's pin 12 is low, if the raster position is in block column 15th first visible half.
 
-<img width="1236" height="640" alt="CS-Sync_16x16-Digits_col14col15" src="https://github.com/user-attachments/assets/5fe0931a-174f-4456-a9ea-f3627d002e73" />
+<img width="1236" height="540" alt="CS-Sync_16x16-Digits_col14col15" src="https://github.com/user-attachments/assets/5fe0931a-174f-4456-a9ea-f3627d002e73" />
 
 In the next section, the circuitry determines if the raster position is within the first visible half of block column 15 and in block row 5. This is implemented with UB4:C and UG5:A. This section derives it's input from bits 5, 6, 7 and 8 of the vertical sync counter and also from the previos section that determines if the raster is in the visible half of horizontal block 15. As a result, UG5:A pin 6 is low, if the raster position is within column 15 row 5 where the rocket score digit has to be displayed.
 
@@ -90,6 +90,7 @@ Finaly all previous checks are summarized in UA5:C and UC5:C to determine the se
 * UC5:C pin 8 -> (any digit visible) -> enable digit output (used at UA5:B)
 
 <img width="455" height="618" alt="CS-Sync_16x16-Digits_summary" src="https://github.com/user-attachments/assets/d14b3dfa-73bd-44a8-bbad-955b8ed94360" />
+
 
 A spreadsheet was used to breakdown, analyse and simulate the 16x16 logic:
 
