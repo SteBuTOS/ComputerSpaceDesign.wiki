@@ -71,17 +71,21 @@ In the first section UC4:D, UB5:C, UE5:A, UC4:C and UE5:B are used to check if t
 
 <img width="1236" height="540" alt="CS-Sync_16x16-Digits_col14col15" src="https://github.com/user-attachments/assets/5fe0931a-174f-4456-a9ea-f3627d002e73" />
 
+
 In the next section, the circuitry determines if the raster position is within the first visible half of block column 15 and in block row 5. This is implemented with UB4:C and UG5:A. This section derives it's input from bits 5, 6, 7 and 8 of the vertical sync counter and also from the previos section that determines if the raster is in the visible half of horizontal block 15. As a result, UG5:A pin 6 is low, if the raster position is within column 15 row 5 where the **rocket score** digit has to be displayed.
 
 <img width="917" height="619" alt="CS-Sync_16x16-Digits_rocketH15V5" src="https://github.com/user-attachments/assets/301d54d9-4030-46a1-ada5-e01c8320162a" />
+
 
 In the next section, the circuitry determines if the raster position is within the first visible half of block column 15 and in block row 7. This is implemented with UA3:E, UB4:D and UG5:B. As before, this section also derives it's input from bits 5, 6, 7 and 8 of the vertical sync counter and also from the first section that determines if the raster is in the visible half of horizontal block 15. As a result, UG5:B pin 8 is low, if the raster position is within column 15 row 7 where the **saucer score** digit has to be displayed.
 
 <img width="819" height="640" alt="CS-Sync_16x16-Digits_saucerH15V7" src="https://github.com/user-attachments/assets/2f875328-7173-44cb-b50b-a734b4703a1f" />
 
+
 In the next section, the circuitry determines if the raster position is either within the first visible half of block column 14 or block column 15 and in block row 9. This is implemented with UB4:A and UF5:A. As before, this section also derives it's input from bits 5, 6, 7 and 8 of the vertical sync counter and also from the first section that determines if the raster is either in the first half of block column 14 or 15. As a result, UF5:A pin 6 is low, if the raster position is either within colum 15 or colum 14 and row 9 where one of the **timer digits** has to be displayed.
 
 <img width="794" height="671" alt="CS-Sync_16x16-Digits_timerH14H15V9" src="https://github.com/user-attachments/assets/cc133756-2200-4626-8553-ff003fa0cac5" />
+
 
 Finaly all previous checks are summarized in UA5:C and UC5:C to determine the select lines A and B that are used by both multiplexers at UG1 and UF1. The section also determines if the raster position is in any of the 4 blocks where a digit has to be displayed, so the digit's segments output (see later) can be switched on or off.
 
