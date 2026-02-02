@@ -67,6 +67,12 @@ An array of logic gates uses the horizontal and vertical sync counters as input,
 
 ![Screenshot 2025-05-08 152844](https://github.com/user-attachments/assets/412a55f3-2913-4390-8c79-0e7714adbd9b)
 
+In a first step UC4:D, UB5:C, UE5:A, UC4:C and UE5:B are used to check if the actual raster position is either in the first visible half of either vertical block column 14 or 15, by using the bits 4, 5, 6, 7 and 8 of the horizontal sync counter. UA5:D pin 13 is low, if the raster position is in block column 14th first visible half, it's pin 12 is low, if the raster position is in block column 15th first visible half.
+
+<img width="1236" height="640" alt="CS-Sync_16x16-Digits_col14col15" src="https://github.com/user-attachments/assets/5fe0931a-174f-4456-a9ea-f3627d002e73" />
+
+
+
 ## Counter Selection
 
 The two multiplexers at UG1 and UF1 are receiving the 4 bit values of all 4 counters for saucer score, rocket score and timer (units and tenth). It selects the 4 bits of just one counter, depending on the select lines that where provided by the 16x16 area check and forwards the 4 bits of the selected counter to the 7-segment logic section.
