@@ -83,11 +83,7 @@ In the next section, the circuitry determines if the raster position is either w
 
 <img width="794" height="671" alt="CS-Sync_16x16-Digits_timerH14H15V9" src="https://github.com/user-attachments/assets/cc133756-2200-4626-8553-ff003fa0cac5" />
 
-## Counter Select
-<img width="819" height="640" alt="CS-Sync_16x16-Digits_saucerH15V7" src="https://github.com/user-attachments/assets/2f875328-7173-44cb-b50b-a734b4703a1f" />
-
-<img width="917" height="619" alt="CS-Sync_16x16-Digits_rocketH15V5" src="https://github.com/user-attachments/assets/301d54d9-4030-46a1-ada5-e01c8320162a" />
-ion
+## Counter Selection
 
 The two multiplexers at UG1 and UF1 are receiving the 4 bit values of all 4 counters for saucer score, rocket score and timer (units and tenth). It selects the 4 bits of just one counter, depending on the select lines that where provided by the 16x16 area check and forwards the 4 bits of the selected counter to the 7-segment logic section.
 
