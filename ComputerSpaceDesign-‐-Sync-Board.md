@@ -71,9 +71,13 @@ In a first step UC4:D, UB5:C, UE5:A, UC4:C and UE5:B are used to check if the ac
 
 <img width="1236" height="640" alt="CS-Sync_16x16-Digits_col14col15" src="https://github.com/user-attachments/assets/5fe0931a-174f-4456-a9ea-f3627d002e73" />
 
+In the next step, the circuitry determines if the raster position is within the first visible half of block column 15 and in block row 5. This is implemented with UB4:C and UG5:A. This section derives it's imput from bits 5, 6, 7 and 8 of the vertical sync counter and also from the previos section that determines if the raster is in the visible half of horizontal block 15. As a result, UG5:A pin 6 is low, if the raster position is within colum 15 row 5 where the rocket score digit has to be displayed.
 
+<img width="917" height="619" alt="CS-Sync_16x16-Digits_rocketH15V5" src="https://github.com/user-attachments/assets/301d54d9-4030-46a1-ada5-e01c8320162a" />
 
-## Counter Selection
+## Counter Select
+<img width="917" height="619" alt="CS-Sync_16x16-Digits_rocketH15V5" src="https://github.com/user-attachments/assets/301d54d9-4030-46a1-ada5-e01c8320162a" />
+ion
 
 The two multiplexers at UG1 and UF1 are receiving the 4 bit values of all 4 counters for saucer score, rocket score and timer (units and tenth). It selects the 4 bits of just one counter, depending on the select lines that where provided by the 16x16 area check and forwards the 4 bits of the selected counter to the 7-segment logic section.
 
