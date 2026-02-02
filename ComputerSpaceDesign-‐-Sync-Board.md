@@ -92,7 +92,7 @@ Finaly all previous checks are summarized in UA5:C and UC5:C to determine the se
 <img width="455" height="618" alt="CS-Sync_16x16-Digits_summary" src="https://github.com/user-attachments/assets/d14b3dfa-73bd-44a8-bbad-955b8ed94360" />
 
 A spreadsheet was used to breakdown, analyse and simulate the 16x16 logic:
-<img width="1763" height="644" alt="CS-Sync_16x16-Digits_spreadsheet" src="https://github.com/user-attachments/assets/571abf06-03fa-4e6e-89eb-ac599e92ac49" />
+<img width="1763" height="450" alt="CS-Sync_16x16-Digits_spreadsheet" src="https://github.com/user-attachments/assets/571abf06-03fa-4e6e-89eb-ac599e92ac49" />
 
 
 ## Counter Selection
