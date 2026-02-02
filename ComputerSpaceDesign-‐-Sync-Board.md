@@ -61,6 +61,12 @@ Note: On the sync board, edge connector J5-16 (CoinCounter1) would normaly provi
 
 # Score/Timer Digits
 
+A significant amount of the Sync-Board's logic is necessary to visualize the score for the rocket and saucer as well as for the game timer.
+
+* 16x16 Area Check: Is the actual raster position within a 16x16 "pixel" block where a digit has to be displayed?
+* Counter Selection: depending on the actual raster position, which counter's digit has to be displayed?
+* 7-Segment Logic: Within the 16x16 block, is the raster position at a location where a pixel for one of the 7 segments has to be displayed?
+
 ## 16x16 Area Check
 
 An array of logic gates uses the horizontal and vertical sync counters as input, to check, if the actual raster position is at a spot, where either a score or a timer digit has to be displayed. It also determines which counters value should be visualized and provides that information as select lines A and B to the multiplexers at UG1 and UF1.
