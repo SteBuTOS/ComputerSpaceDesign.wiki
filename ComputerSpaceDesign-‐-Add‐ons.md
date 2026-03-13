@@ -119,9 +119,11 @@ This is work in progress and will be earliest available around February 2026.
 
 # Interposer PCB for Score Digit extension
 
-Interposer PCB for Revision 1 Sync-Board to fix the issue with scores beyond "9" Extends the scores for Rocket and Saucer to a max of 99 counts with prober 2 digits display.
+The Interposer PCB for Revision 1 Sync-Board will fix the issue with scores beyond "9". It extends the scores for Rocket and Saucer to a max of 99 counts with prober 2 digits display.
 
-The interposer PCB is compatible with all revision 1 Sync-boards (including the original boards from 1971). The Interposer PCB will make connection to the Sync-board via male pin-headers to eight IC sockets on the Sync-board. Besides of socketing those eight IC's no other changes need to done to the Sync-board, so it's kind of a "minimally invasive" modification.
+<img width="899" height="768" alt="CS-Digits-V5_PCB" src="https://github.com/user-attachments/assets/c7dfd2cc-4d6a-4140-a93e-d44bb8e8ab08" />
+
+The interposer PCB is compatible with all revision 1 Sync-boards (including the original boards from 1971). It will make connection to the Sync-board via male pin-headers to eight IC sockets on the Sync-board. Besides of socketing those eight IC's no other changes need to done to the Sync-board, so it's kind of a "minimally invasive" modification.
 
 For more details, please read the following documentation:
 https://github.com/SteBuTOS/ComputerSpaceDesign/blob/master/Add-ons/CS-Digits/CS-Digits-V5_docu.pdf
