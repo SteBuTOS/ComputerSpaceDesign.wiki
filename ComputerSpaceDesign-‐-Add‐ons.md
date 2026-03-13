@@ -117,3 +117,15 @@ https://github.com/SteBuTOS/ComputerSpaceDesign/blob/master/Add-ons/CS-Controlle
 Some Cinch Jones Beau to IDC type adapter would allow to connect the handheld controller directly to the native CS connector without backplane PCB.
 This is work in progress and will be earliest available around February 2026.
 
+# Interposer PCB for Score Digit extension
+
+Interposer PCB for Revision 1 Sync-Board to fix the issue with scores beyond "9" Extends the scores for Rocket and Saucer to a max of 99 counts with prober 2 digits display.
+
+The interposer PCB is compatible with all revision 1 Sync-boards (including the original boards from 1971). The Interposer PCB will make connection to the Sync-board via male pin-headers to eight IC sockets on the Sync-board. Besides of socketing those eight IC's no other changes need to done to the Sync-board, so it's kind of a "minimally invasive" modification.
+
+For more details, please read the following documentation:
+https://github.com/SteBuTOS/ComputerSpaceDesign/blob/master/Add-ons/CS-Digits/CS-Digits-V5_docu.pdf
+
+![IMG_6122](https://github.com/user-attachments/assets/83e0da70-4427-4a47-aa2d-4956e2e96763)
+
+
