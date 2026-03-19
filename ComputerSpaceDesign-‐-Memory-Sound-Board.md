@@ -62,8 +62,12 @@ The left turn is directly triggered by the left turn switch that is comming from
 # Right Turn Condition
 
 The right turn has two different triggers:
-- The right turn switch is pressed and an oscilator pulse is received on UF6 pin 9 (similar to the left rotation) or
-- A "Spin" signal is triggered by the collision detection and the spin oscilator is providing a pulse (UF2 and C29).
+* The right turn switch is pressed and an oscilator pulse is received on UF6 pin 9 (similar to the left rotation) or
+* A "Spin" signal is triggered by the collision detection and the spin oscilator is providing a pulse (UF2 and C29).
+
+Side note: 
+* The duration of the rocket spin is determined by the oscilator section of the collision detection on the Sync-board. 
+* The speed of the spinning is determined by the oscilator section on the Memory/Sound-board.
 
 # Horizontal and Vertical Velocity
 
