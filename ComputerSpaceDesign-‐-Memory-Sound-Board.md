@@ -32,6 +32,11 @@ See also the following historic document for reference:
 
 https://github.com/SteBuTOS/ComputerSpaceDesign/blob/master/Rocket%20Rotation%20Diagrams.pdf
 
+Be aware that "E-3-15=0" at the top of the first table and "E-3-15=1" at the top of the second table refer to the flip-flop that acts as the 5th bit of the vector counter.
+
+<img width="663" height="373" alt="image" src="https://github.com/user-attachments/assets/c5bfb255-59ed-4ac3-84ed-a12b7cde179c" />
+
+
 # Sprite Generation - Saucer
 While the rocket has a maximum dimension by 16 by 16 "pixels", the saucer can only have 16 (width) by 8 (height). The limitation in height is a pay off caused by its duplication.
 
