@@ -28,6 +28,10 @@ The modifier table for all 8 segments is as follows (starting with A at 5 past 1
 
 ![CS-MemoryBrd_RocketVectors](https://github.com/user-attachments/assets/3795c139-4a8d-40bc-bc01-bac484ea1864)
 
+See also the following historic document for reference:
+
+https://github.com/SteBuTOS/ComputerSpaceDesign/blob/master/Rocket%20Rotation%20Diagrams.pdf
+
 # Sprite Generation - Saucer
 While the rocket has a maximum dimension by 16 by 16 "pixels", the saucer can only have 16 (width) by 8 (height). The limitation in height is a pay off caused by its duplication.
 
