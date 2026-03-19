@@ -43,7 +43,7 @@ While the rocket has a maximum dimension by 16 by 16 "pixels", the saucer can on
 The duplication of the saucer is as simple as it is fascinating: 
 On the motion board, UA3 pin 11 is connected to UD3 pin 11 instead of UE3 pin 11. AU3 is a big NAND gate that generates the SaucerEnable signal. While normaly only the 4 most significant bits of the vertical and horizontal counters are used to generate the SaucerEnable (and also RocketEnable) signal, they made a tiny change und used for the saucer instead of bits 5, 6, 7 and 8 the bits 4, 5, 6 and 7. This causes the that the 4 bit pattern appears twice over the span of 256 vertival lines instead of just one time. But, it takes away one bit of the lower part, which is used for the select lines for the saucer shape. Therefore just a height of 8 pixels possible.
 
-<img width="1438" height="903" alt="image" src="https://github.com/user-attachments/assets/7f1f183a-219f-4439-8b6e-a14cb9119193" />
+<img width="1000" height="903" alt="image" src="https://github.com/user-attachments/assets/7f1f183a-219f-4439-8b6e-a14cb9119193" />
 
 The saucer has a perfect semetrical shape on the vertical and the horizontal axis. Therefore the h-mirroring and the v-mirroring that modifies the address lines for the rocket have no visual impact for the saucer, which reduces complexity in the circuitry that otherwise would be necessary in addition.
 
