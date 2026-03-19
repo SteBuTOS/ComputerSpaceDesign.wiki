@@ -66,8 +66,8 @@ The right turn has two different triggers:
 * A "Spin" signal is triggered by the collision detection and the spin oscilator is providing a pulse (UF2 and C29).
 
 Side note: 
-* The duration of the rocket spin is determined by the oscilator section of the collision detection on the Sync-board. 
-* The speed of the spinning is determined by the oscilator section on the Memory/Sound-board.
+* The **duration** of the rocket spin is determined by the oscilator section of the collision detection on the Sync-board. 
+* The **speed** of the spinning is determined by the oscilator section on the Memory/Sound-board.
 
 # Horizontal and Vertical Velocity
 
