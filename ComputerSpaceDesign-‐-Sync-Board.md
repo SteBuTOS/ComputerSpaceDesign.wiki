@@ -164,3 +164,16 @@ Follow-up activities triggered by the collision detections are
 
 The area indicated as Collision Execution consists also of an oscilator circuitry for timing of previos mentioned activities.
 
+# Game Time Clock Generator
+
+The game time clock generator provides the clock signal for the Timer Unit counter at UE1. 
+It is joined via an NAND-Gate at UG2:A that has a second input, coming from UG3:A pin 1 that signals that the machine is in game mode and not in attract mode.
+
+The speed of the game can be adjusted with the 100k Ohm potentiometer at RV1.
+RV1 can be replaced with potentiometers of a higher maximum resistance.
+Here are measurements for 100k versus 250k Ohm:
+
+* 100k Ohm   min 45 seconds   max 94 seconds (1:34 minutes)
+* 250k Ohm   min 45 seconds   max 171 seconds (2:51 minutes)
+
+(The measurements can deviate slightly due to building tolarences of the electronic components)
